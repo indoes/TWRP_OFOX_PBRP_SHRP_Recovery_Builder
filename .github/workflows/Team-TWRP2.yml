@@ -1,4 +1,4 @@
-name: TeamWin [TWRP]
+name: New TeamWin [TWRP]
 
 on:
   workflow_dispatch:
